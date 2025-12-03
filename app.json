@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Dewy Trauma Guide",
+    "slug": "dewy-trauma-guide",
+    "version": "1.0.0",
+    "sdkVersion": "50.0.0",
+    "platforms": ["ios","android","web"],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#ffffff" }
+  }
+}
